@@ -41,6 +41,7 @@ There will be a list of reviews from students who have visited the gym on this p
 
 # SEQUENCE DIAGRAM
 
+
 # CHALLENGES FACED IN DEVELOPING THE APPLICATION
 Creating a comprehensive gym management system requires careful consideration of various components, including user registration, booking pages, profile pages, a list of bookings, customer reviews, and user profiles. Designing and implementing such a system involves tackling complex challenges related to data organization, system interactions, and user experience.
 
