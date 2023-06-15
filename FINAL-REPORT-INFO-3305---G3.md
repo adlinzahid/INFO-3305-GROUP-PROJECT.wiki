@@ -26,4 +26,15 @@ We also want to make it easy for users to maintain their profiles and appointmen
 
 # FEATURES AND FUNCTIONALITIES OF THE WEB APPLICATION
 
-
+### 1. Homepage
+This page will display the gym’s location, pictures of the gym to convince potential clients and operating hours. Visitors to the gym management system website will be able to get more information about the gym through this page. This will in turn build trust between client and business owner. 
+### 2. Registration Page
+On this page, a female IIUM student can create an account that will require their personal data. In particular, when it comes to digital client acquisition, the registration form is the initial point of contact for potential customers with your company. When registering for an event, program, membership, list, etc., a person fills out a form with a number of fields and submits it to a company or another person. 
+### 3. Profile Page
+Only the user's full name, phone number, email address, and matric ID will be shown on this page. These are the informational pieces that were gathered during the registration phase. Users can make any necessary updates to their profile page at any time.
+### 4. Booking Page
+Users can select their chosen day and hour on this page to reserve their gym session as well as the gym room of their selection.
+### 5. List of Booking
+This part shows a list of gym rooms that have already been booked. This will allow users to know when they can book their preferred gym room by looking at the time the previous session ends. 
+### 6. Customer Review 
+There will be a list of reviews from students who have visited the gym on this page. It displays what current members think of our gym, including their opinions on the quality of the equipment and their satisfaction with our level of service.
