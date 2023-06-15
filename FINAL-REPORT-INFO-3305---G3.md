@@ -38,3 +38,18 @@ Users can select their chosen day and hour on this page to reserve their gym ses
 This part shows a list of gym rooms that have already been booked. This will allow users to know when they can book their preferred gym room by looking at the time the previous session ends. 
 ### 6. Customer Review 
 There will be a list of reviews from students who have visited the gym on this page. It displays what current members think of our gym, including their opinions on the quality of the equipment and their satisfaction with our level of service.
+
+# SEQUENCE DIAGRAM
+
+# CHALLENGES FACED IN DEVELOPING THE APPLICATION
+Creating a comprehensive gym management system requires careful consideration of various components, including user registration, booking pages, profile pages, a list of bookings, customer reviews, and user profiles. Designing and implementing such a system involves tackling complex challenges related to data organization, system interactions, and user experience.
+
+One of the critical aspects of developing a gym management system is ensuring a seamless and intuitive user experience. This involves designing user-friendly interfaces that allow users to navigate through different features and functionalities effortlessly. Additionally, it requires handling complex data links and interactions, such as managing user bookings, handling payments, and generating invoices. Ensuring the system can handle these operations smoothly and efficiently is crucial for providing a positive user experience.
+Another significant challenge in complex system design is integrating Laravel, a powerful PHP framework, with a Bootstrap template. While Laravel provides a robust backend structure and functionality, Bootstrap offers a wide range of pre-designed components and responsive layouts. Integrating these two technologies requires careful consideration of their differences in terms of structure, functionality, and dynamic content handling.
+
+One specific challenge in this integration is converting the static HTML structure of the Bootstrap template into Blade templates, which are used in Laravel's Blade templating engine. This conversion process involves transforming the HTML structure into reusable Blade templates, enabling dynamic content rendering and easy integration with Laravel's backend functionalities. It requires a deep understanding of Blade's syntax and features to ensure a smooth integration between Laravel and the Bootstrap template.
+
+Additionally, developing the gym management system on separate personal laptops posed another challenge. Each group member worked individually on their own laptop, which required finding a solution for creating individual Laravel projects and effectively collaborating through version control. This challenge was overcome by ensuring that each member set up their own Laravel project on their laptop, established a Git repository within their project directory, and connected it to a remote repository on GitHub. This allowed for efficient collaboration, version control, and the seamless integration of individual contributions into the overall project.
+
+In conclusion, designing a complex gym management system involves overcoming various challenges. These challenges range from creating a seamless user experience and integrating Laravel with Bootstrap templates to coordinating development efforts on separate laptops. By addressing these challenges effectively and leveraging the capabilities of Laravel and other technologies, it is possible to develop a robust and user-friendly gym management system that meets the needs of both the gym administrators and the customers.
+
