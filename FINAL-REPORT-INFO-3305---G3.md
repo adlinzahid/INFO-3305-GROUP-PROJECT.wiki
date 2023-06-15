@@ -60,23 +60,37 @@ In conclusion, designing a complex gym management system involves overcoming var
 
 ![WhatsApp Image 2023-06-15 at 10 44 10 PM](https://github.com/adlinzahid/INFO-3305-GROUP-PROJECT/assets/107494408/b997ef59-c672-4ae1-90ad-62f2615912e1)
 
+User can get the information about IIUM Female Gym from this page.
+
 ### Registration
 ![WhatsApp Image 2023-06-15 at 10 50 03 PM](https://github.com/adlinzahid/INFO-3305-GROUP-PROJECT/assets/107494408/7100047e-1a79-41f2-8398-fe50193e991b)
+
+A visitor or user can register for this gym management system by filling in their personal details. Once registered, a pop-up message to alert the user that they have been registered will be shown.
 
 ### Booking
 ![WhatsApp Image 2023-06-15 at 10 49 03 PM](https://github.com/adlinzahid/INFO-3305-GROUP-PROJECT/assets/107494408/e28ad8c4-5e56-49aa-ab28-b4651dd9a5af)
 ![WhatsApp Image 2023-06-15 at 10 49 24 PM](https://github.com/adlinzahid/INFO-3305-GROUP-PROJECT/assets/107494408/0e8bfab9-5384-4ca7-b5e8-96b3949d4a28)
 
+A registered user can book a gym session online through this page by filling in the needed details.
+
 ### List of Booking
 ![WhatsApp Image 2023-06-15 at 10 50 35 PM](https://github.com/adlinzahid/INFO-3305-GROUP-PROJECT/assets/107494408/5c3dfd9b-af86-4668-a85a-7c0646f91a02)
+
+This page will display the list of bookings that have been inserted into the database.
 
 
 
 ### Profile
 ![WhatsApp Image 2023-06-15 at 10 50 35 PM](https://github.com/adlinzahid/INFO-3305-GROUP-PROJECT/assets/107494408/660a7095-88c7-430d-aeee-e7600a2ecc5b)
- Image 2023-06-15 at 10 51 42 PM](https://github.com/adlinzahid/INFO-3305-GROUP-PROJECT/assets/107494408/357e8671-52e5-452e-9c00-996336a4bb69)
+
+This page displays the user profile.
+
 
 ### Customer Feedback
+
+![WhatsApp Image 2023-06-15 at 10 51 14 PM (1)](https://github.com/adlinzahid/INFO-3305-GROUP-PROJECT/assets/107494408/506a74dc-3f7a-4c03-8685-ae491d71428e)
+
+This page allows visitors, even non-registered user to leave a feedback regarding the gym.
 
 
 
