@@ -40,7 +40,7 @@ This part shows a list of gym rooms that have already been booked. This will all
 There will be a list of reviews from students who have visited the gym on this page. It displays what current members think of our gym, including their opinions on the quality of the equipment and their satisfaction with our level of service.
 
 # SEQUENCE DIAGRAM
-
+![](https://user-images.githubusercontent.com/107473753/240800991-307d6dde-a252-4c0e-bd43-69f7be587342.png)
 
 # CHALLENGES FACED IN DEVELOPING THE APPLICATION
 Creating a comprehensive gym management system requires careful consideration of various components, including user registration, booking pages, profile pages, a list of bookings, customer reviews, and user profiles. Designing and implementing such a system involves tackling complex challenges related to data organization, system interactions, and user experience.
@@ -55,3 +55,28 @@ Additionally, developing the gym management system on separate personal laptops 
 In conclusion, designing a complex gym management system involves overcoming various challenges. These challenges range from creating a seamless user experience and integrating Laravel with Bootstrap templates to coordinating development efforts on separate laptops. By addressing these challenges effectively and leveraging the capabilities of Laravel and other technologies, it is possible to develop a robust and user-friendly gym management system that meets the needs of both the gym administrators and the customers.
 
 # PROJECT SYSTEM CAPTURED AND EXPLANATION
+
+### Homepage
+
+![WhatsApp Image 2023-06-15 at 10 44 10 PM](https://github.com/adlinzahid/INFO-3305-GROUP-PROJECT/assets/107494408/b997ef59-c672-4ae1-90ad-62f2615912e1)
+
+### Registration
+![WhatsApp Image 2023-06-15 at 10 50 03 PM](https://github.com/adlinzahid/INFO-3305-GROUP-PROJECT/assets/107494408/7100047e-1a79-41f2-8398-fe50193e991b)
+
+### Booking
+![WhatsApp Image 2023-06-15 at 10 49 03 PM](https://github.com/adlinzahid/INFO-3305-GROUP-PROJECT/assets/107494408/e28ad8c4-5e56-49aa-ab28-b4651dd9a5af)
+![WhatsApp Image 2023-06-15 at 10 49 24 PM](https://github.com/adlinzahid/INFO-3305-GROUP-PROJECT/assets/107494408/0e8bfab9-5384-4ca7-b5e8-96b3949d4a28)
+
+### List of Booking
+![WhatsApp Image 2023-06-15 at 10 50 35 PM](https://github.com/adlinzahid/INFO-3305-GROUP-PROJECT/assets/107494408/5c3dfd9b-af86-4668-a85a-7c0646f91a02)
+
+
+
+### Profile
+![WhatsApp Image 2023-06-15 at 10 50 35 PM](https://github.com/adlinzahid/INFO-3305-GROUP-PROJECT/assets/107494408/660a7095-88c7-430d-aeee-e7600a2ecc5b)
+ Image 2023-06-15 at 10 51 42 PM](https://github.com/adlinzahid/INFO-3305-GROUP-PROJECT/assets/107494408/357e8671-52e5-452e-9c00-996336a4bb69)
+
+### Customer Feedback
+
+
+
